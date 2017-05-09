@@ -59,3 +59,18 @@ Unterhalb von Sections können zusätzlich Eigenschaften (Properties) definiert 
     Es ist okay und gewünscht, in einer tieferen Section wieder mit Properties level 1 zu beginnen.
 
 ## Spezielle Sections
+Einige Sections eines DM-Dokuments sind besonders ausgezeichnet. 
+### Main Section
+Die erste explizit geschriebene Section Level 1 ist die `Main Section` eines Dokumentes und trägt die Nummer 1. Es ist möglich, ein Dokument ohne Main Section zu erstellen, indem man keine Section level 1 erzeugt. 
+### Head Section
+Jedes Dokument enthält eine implizite Section, genannt `Head Section`, die alles enthält, was vor der Main Section steht. Diese Section hat die Nummer 0; beginnt das Dokument mit einer section Level 1, so ist die Head Section leer, aber sie existiert immer. Die Head Section kann Paragraphs und Properties enthalten; es ist auch möglich Subsections in der Head Section zu haben, wenn man Sections tieferer Level vor der ersten Section level 1 hat.
+
+    Paragraph in der Head Section.
+
+    Weiterer Paragraph in der Head Section.
+
+    .keyword Property title
+    Paragraph in einer Property in der Head Section
+
+    # Main Section
+    Erster Paragraph in der Main Section.
