@@ -1,7 +1,8 @@
 DM ist die Deep Mud Beschreibungssprache zum Erzeugen von Objekten. Die Syntax ist an Markdown angelegt und für die Bedürfnisse eine Raum- und Gegenstandsbeschreibungssprache angepasst. Es handelt sich um einen sehr frühen Entwurf, alles ist noch in der Entwicklung und kann geändert werden. Das DM-Format ist auf Englisch definiert, daher werden hier in der deutschsprachigen Beschreibung die englischen Begriffe mitverwendet. Eine formale Spezifikation wäre am Ende des Designprozesses wünschenswert.
 
-# Struktur
+DM-Dokumente werden in einen Baum geparsed, der dann vom Deep Mud Driver genutzt wird, um Räume, Items und Monster zu definieren, indem die Werte aus den Dokumentknoten zum Setzen von Objekteigenschaften verwendet werden.
 
+# Struktur
 ## Textabsätze
 DM-Dokumente bestehen hauptsächlich aus Text, der in Absätzen (paragraphs) angeordnet ist. Aufeinanderfolgende Textzeilen gehören zu einem Absatz. Leerzeilen (Zeilen nur aus Whitespaces) beenden einen Absatz; mehrere Leerzeilen hintereinander zählen wie eine einzelne.
     
