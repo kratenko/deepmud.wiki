@@ -2,6 +2,8 @@ DM ist die Deep Mud Beschreibungssprache zum Erzeugen von Objekten. Die Syntax i
 
 DM-Dokumente werden in einen Baum geparsed, der dann vom Deep Mud Driver genutzt wird, um Räume, Items und Monster zu definieren, indem die Werte aus den Dokumentknoten zum Setzen von Objekteigenschaften verwendet werden.
 
+Das DM steht für "Deep Mud"; wenn dir das lieber ist, kannst du es auch als "Descriptive Mud" auslegen - oder, falls du auf PnP stehst, auch gerne als "Dungeon Master". Dass dm die gleichen Buchstaben hat wie die Abkürzung für Markdown, nur vertauscht, muss Zufall sein.
+
 # Struktur
 ## Textabsätze
 DM-Dokumente bestehen hauptsächlich aus Text, der in Absätzen (paragraphs) angeordnet ist. Aufeinanderfolgende Textzeilen gehören zu einem Absatz. Leerzeilen (Zeilen nur aus Whitespaces) beenden einen Absatz; mehrere Leerzeilen hintereinander zählen wie eine einzelne.
