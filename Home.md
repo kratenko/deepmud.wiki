@@ -12,7 +12,15 @@ Meine ersten Versuche zum Auswerten mit MD-Frameworks waren auch nicht sehr erfo
 Ich tendiere immer noch zu einer eigenen Sprache an MD orientiert. Die Vorteile von 'nem fertigen Parser überzeugen mich nach wie vor nicht, gegenüber den Problemen, die man dadurch hat.
 
 ## Technik webservice
-Der Webserviceansatz klappt bei mir im Kopf noch nicht so recht. Ein großer Anteil im MUD ist push vom Server. Das passt zu Webservices nicht so recht, wie ich sie kenne...
+> Der Webserviceansatz klappt bei mir im Kopf noch nicht so recht. Ein großer Anteil im MUD ist push vom Server. Das passt zu Webservices nicht so recht, wie ich sie kenne...
+
+Ungefaehr so:
+
+               .--> [text formatter] -->    TCP[telnet] -->  [telnet/MUD client]
+    [driver] --+
+               '--> [HTML formatter] --> TCP[websocket] --> [browser] --> [JS MUD client]
+
+wobei der `HTML formatter` die Aufgabe hat, die Ausgabe in einer schoenen Art und Weise zu interpretieren, oder zumindest so, dass alle Informationen die der JS MUD client braucht enthalten sind. Beispielsweise annotation der Textsegmente (item, kampfnachricht, "bewegung nach osten", kartenausgabe, ...).
 
 ## Sprache
 Deutsch vs. Englisch für Code. Wenn wir deutsche Sprache haben, haben wir auf jeden Fall einen Bruch. Mein eigentlicher Grundsatz beim coden ist ja, alles auf Englisch, um die wenigste Inkonsistenz zu haben, aber hier würde ich davon abweichen, weil ein MUD einfach so sehr auf die Sprache bezogen ist, dass man dort mehr Inkonsistenz hätte...
