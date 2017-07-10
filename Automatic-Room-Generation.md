@@ -1,6 +1,8 @@
 ## Potentielles Modell: Beschreibungsbauer
 
-### Trainingsdaten: Kontinuierliche Raumbeschreibungen von vorhandenen MUDs (long desc., inkl. Ausgaenge) und die Himmelsrichtung in die gegangen wurde. 
+### Trainingsdaten
+
+Kontinuierliche Raumbeschreibungen von vorhandenen MUDs (long desc., inkl. Ausgaenge) und die Himmelsrichtung in die gegangen wurde. 
 
 Beispiel: 
 
