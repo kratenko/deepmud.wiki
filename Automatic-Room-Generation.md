@@ -1,6 +1,6 @@
-# Potentielles Modell: Beschreibungsbauer
+## Potentielles Modell: Beschreibungsbauer
 
-## Trainingsdaten: Kontinuierliche Raumbeschreibungen von vorhandenen MUDs (long desc., inkl. Ausgaenge) und die Himmelsrichtung in die gegangen wurde. 
+### Trainingsdaten: Kontinuierliche Raumbeschreibungen von vorhandenen MUDs (long desc., inkl. Ausgaenge) und die Himmelsrichtung in die gegangen wurde. 
 
 Beispiel: 
 
@@ -9,19 +9,19 @@ Beispiel:
        ('Du stehst auf einer Lichtung in einem Wald. Ausgaenge: Osten','Westen'),
      ]
 
-## Eingabe
+### Eingabe
 
 Raumbeschreibung (long desc.)
 Gehrichtung
 
-## Ausgabe
+### Ausgabe
 
 Beschreibung
 
-## Unterliegendes Modell
+### Unterliegendes Modell
 
 Potentiell: seq2seq, memory networks, QRNN
 
-## Trainingprozess
+### Trainingprozess
 
 Erst kurze Raumbeschreibungen, dann immer laenger werdende Raumbeschreibungen.
